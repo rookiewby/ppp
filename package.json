@@ -6,8 +6,16 @@
   "scripts": {
     "build": "echo 'Static site — no build step required' && exit 0",
     "dev": "npx serve .",
-    "deploy": "vercel --prod"
+    "deploy": "vercel"
   },
-  "keywords": ["markdown", "wps", "format", "ai-text"],
-  "license": "MIT"
+  "keywords": [
+    "markdown",
+    "wps",
+    "format",
+    "ai-text"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "vercel": "^56.3.1"
+  }
 }
