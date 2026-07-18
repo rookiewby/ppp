@@ -1,0 +1,13 @@
+{
+  "name": "ai-text-format-fixer",
+  "version": "1.0.0",
+  "description": "AI 文本格式修复工具 — 解决粘贴到 WPS 的格式错乱问题",
+  "private": true,
+  "scripts": {
+    "build": "echo 'Static site — no build step required' && exit 0",
+    "dev": "npx serve .",
+    "deploy": "vercel --prod"
+  },
+  "keywords": ["markdown", "wps", "format", "ai-text"],
+  "license": "MIT"
+}

@@ -1,0 +1,145 @@
+/* ============================================
+   themes.css — 三套切换模板样式变量
+   ============================================ */
+
+/* ----- 财会论文模板（默认） ----- */
+.theme-finance {
+  --template-font-family: "SimSun", "STSong", "Songti SC", serif;
+  --template-font-size: 14px;
+  --template-line-height: 1.75;
+  --template-heading-font: "SimSun", "STSong", "Songti SC", serif;
+  --template-heading-weight: 700;
+  --template-color-text: #1e293b;
+  --template-color-heading: #1e293b;
+  --template-color-link: #2563eb;
+  --template-color-blockquote-bg: #f8fafc;
+  --template-color-blockquote-border: #64748b;
+  --template-color-code-bg: #f1f5f9;
+  --template-color-table-border: #cbd5e1;
+  --template-color-table-header-bg: #f1f5f9;
+  --template-color-table-stripe: #fafbfc;
+  --template-pre-bg: #f8fafc;
+  --template-pre-border: #e2e8f0;
+  --template-page-margin: 28px;
+}
+
+/* ----- 学习笔记模板 ----- */
+.theme-notes {
+  --template-font-family: "Microsoft YaHei", "PingFang SC", "Hiragino Sans GB", sans-serif;
+  --template-font-size: 15px;
+  --template-line-height: 1.8;
+  --template-heading-font: "Microsoft YaHei", "PingFang SC", sans-serif;
+  --template-heading-weight: 700;
+  --template-color-text: #1e293b;
+  --template-color-heading: #7c3aed;
+  --template-color-link: #7c3aed;
+  --template-color-blockquote-bg: #f5f3ff;
+  --template-color-blockquote-border: #7c3aed;
+  --template-color-code-bg: #f5f3ff;
+  --template-color-table-border: #e9d5ff;
+  --template-color-table-header-bg: #f5f3ff;
+  --template-color-table-stripe: #faf5ff;
+  --template-pre-bg: #faf5ff;
+  --template-pre-border: #e9d5ff;
+  --template-page-margin: 28px;
+}
+
+/* 笔记模板：标题彩色点缀 */
+.theme-notes .preview-content h2 { color: #7c3aed; }
+.theme-notes .preview-content h3 { color: #9333ea; }
+.theme-notes .preview-content h4 { color: #a855f7; }
+
+/* ----- 代码展示模板 ----- */
+.theme-code {
+  --template-font-family: "SF Mono", "Fira Code", "JetBrains Mono", "Menlo", "Consolas", monospace;
+  --template-font-size: 13px;
+  --template-line-height: 1.7;
+  --template-heading-font: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", sans-serif;
+  --template-heading-weight: 700;
+  --template-color-text: #1e293b;
+  --template-color-heading: #0f172a;
+  --template-color-link: #0ea5e9;
+  --template-color-blockquote-bg: #f0f9ff;
+  --template-color-blockquote-border: #0ea5e9;
+  --template-color-code-bg: #0f172a;
+  --template-color-table-border: #334155;
+  --template-color-table-header-bg: #1e293b;
+  --template-color-table-stripe: #f8fafc;
+  --template-pre-bg: #0f172a;
+  --template-pre-border: #1e293b;
+  --template-page-margin: 24px;
+}
+
+/* 代码模板：暗色代码块 + 白色文字 */
+.theme-code .preview-content pre {
+  background: var(--template-pre-bg);
+  border-color: var(--template-pre-border);
+}
+
+.theme-code .preview-content pre code {
+  color: #e2e8f0;
+}
+
+.theme-code .preview-content code:not(pre code) {
+  background: #1e293b;
+  color: #e2e8f0;
+}
+
+.theme-code .preview-content table {
+  font-family: var(--font-sans);
+}
+
+.theme-code .preview-content th {
+  color: #f8fafc;
+}
+
+/* ----- 统一应用模板变量到预览区 ----- */
+.preview-content {
+  font-family: var(--template-font-family);
+  font-size: var(--template-font-size);
+  line-height: var(--template-line-height);
+  color: var(--template-color-text);
+  padding: var(--template-page-margin);
+}
+
+.preview-content h1,
+.preview-content h2,
+.preview-content h3,
+.preview-content h4,
+.preview-content h5,
+.preview-content h6 {
+  font-family: var(--template-heading-font);
+  font-weight: var(--template-heading-weight);
+  color: var(--template-color-heading);
+}
+
+.preview-content a {
+  color: var(--template-color-link);
+}
+
+.preview-content blockquote {
+  background: var(--template-color-blockquote-bg);
+  border-left-color: var(--template-color-blockquote-border);
+}
+
+.preview-content code:not(pre code) {
+  background: var(--template-color-code-bg);
+}
+
+.preview-content table th,
+.preview-content table td {
+  border-color: var(--template-color-table-border);
+}
+
+.preview-content table th {
+  background: var(--template-color-table-header-bg);
+}
+
+.preview-content table tr:nth-child(even) {
+  background: var(--template-color-table-stripe);
+}
+
+.preview-content pre {
+  background: var(--template-pre-bg, #f8fafc);
+  border-color: var(--template-pre-border, #e2e8f0);
+}

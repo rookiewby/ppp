@@ -1,0 +1,40 @@
+/* ============================================
+   highlight-theme.css — highlight.js 代码高亮主题
+   配合三套模板切换
+   ============================================ */
+
+/* 默认亮色主题（跟随 github.min.css，此处仅微调兼容性） */
+.hljs {
+  background: transparent !important;
+  padding: 0 !important;
+  overflow: visible !important;
+}
+
+/* 代码模板下使用深色适配 */
+.theme-code .preview-content pre .hljs {
+  color: #e2e8f0;
+}
+
+.theme-code .hljs-keyword { color: #c084fc; }
+.theme-code .hljs-string { color: #86efac; }
+.theme-code .hljs-number { color: #fde68a; }
+.theme-code .hljs-comment { color: #94a3b8; font-style: italic; }
+.theme-code .hljs-function { color: #60a5fa; }
+.theme-code .hljs-title { color: #60a5fa; }
+.theme-code .hljs-built_in { color: #fbbf24; }
+.theme-code .hljs-attr { color: #f472b6; }
+.theme-code .hljs-params { color: #e2e8f0; }
+.theme-code .hljs-literal { color: #fde68a; }
+.theme-code .hljs-type { color: #fbbf24; }
+.theme-code .hljs-meta { color: #94a3b8; }
+.theme-code .hljs-tag { color: #f472b6; }
+.theme-code .hljs-name { color: #f472b6; }
+.theme-code .hljs-selector-class { color: #60a5fa; }
+.theme-code .hljs-selector-id { color: #f472b6; }
+.theme-code .hljs-attribute { color: #c084fc; }
+.theme-code .hljs-regexp { color: #86efac; }
+.theme-code .hljs-link { color: #60a5fa; text-decoration: underline; }
+.theme-code .hljs-symbol { color: #fde68a; }
+.theme-code .hljs-bullet { color: #f472b6; }
+.theme-code .hljs-emphasis { font-style: italic; }
+.theme-code .hljs-strong { font-weight: bold; }
